@@ -60,6 +60,7 @@ The following companies host OpenStreetMap tiles.
 * [Geofabrik](https://www.geofabrik.de/maps/rendering.html){: target=_blank}, Germany
 * [Makina Corpus](https://makina-corpus.com/){: target=_blank}, France
 * [mapz.com by Kober-Kümmerly+Frey](https://www.mapz.com/){: target=_blank}, Germany
+* [Yatmo](https://yatmo.com/){: target=_blank}, Belgium
 
 ## Printable cartography
 
