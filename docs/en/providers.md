@@ -22,6 +22,7 @@ The following companies offer development services and consulting for sites wish
 * [Jawg](https://www.jawg.io/){: target=_blank}, France
 * [Makina Corpus](https://makina-corpus.com/){: target=_blank}, France
 * [Mapbox](https://www.mapbox.com/){: target=_blank}, US
+* [MapLark](https://maplark.com/){: target=_blank}, Sweden
 * [MapTiler](https://www.maptiler.com/){: target=_blank}, Switzerland
 * [Maptoolkit](https://www.maptoolkit.com/){: target=_blank}, Germany/Austria
 * [mapz.com by Kober-Kümmerly+Frey](https://www.mapz.com/){: target=_blank}, Germany
@@ -42,6 +43,8 @@ The following companies host OpenStreetMap tiles.
 * [LatLng](https://www.latlng.work/){: target=_blank}, US
 * [Mapbox](http://mapbox.com/){: target=_blank}, US
 * [MapIron](https://mapiron.com){: target=_blank}, US
+* [Mapricot](https://mapricot.com/features/map-tiles/){: target=_blank}, US
+* [Maps by DeltaBreen](https://maps.deltabreen.eu/){: target=_blank}, Ireland
 * [MapTiler](https://www.maptiler.com/){: target=_blank}, Switzerland
 * [MapTiles API](https://www.maptilesapi.com/){: target=_blank}, US
 * [Maptoolkit](https://www.maptoolkit.com/){: target=_blank}, Germany/Austria
@@ -59,6 +62,7 @@ The following companies host OpenStreetMap tiles.
 * [Geofabrik](https://www.geofabrik.de/maps/rendering.html){: target=_blank}, Germany
 * [Makina Corpus](https://makina-corpus.com/){: target=_blank}, France
 * [mapz.com by Kober-Kümmerly+Frey](https://www.mapz.com/){: target=_blank}, Germany
+* [Yatmo](https://yatmo.com/){: target=_blank}, Belgium
 
 ## Printable cartography
 
