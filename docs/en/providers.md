@@ -41,6 +41,7 @@ The following companies host OpenStreetMap tiles.
 * [Geoapify](https://www.geoapify.com/api/map-tiles/){: target=_blank}, Germany
 * [Jawg](https://www.jawg.io/){: target=_blank}, France
 * [LatLng](https://www.latlng.work/){: target=_blank}, US
+* [Loadamap](https://loadamap.com/map-tiles-api){: target=_blank}, Serbia
 * [Mapbox](http://mapbox.com/){: target=_blank}, US
 * [MapIron](https://mapiron.com){: target=_blank}, US
 * [Mapricot](https://mapricot.com/features/map-tiles/){: target=_blank}, US
