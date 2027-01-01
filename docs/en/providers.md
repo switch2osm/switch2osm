@@ -39,6 +39,7 @@ The following companies host OpenStreetMap tiles.
 
 * [Carto](https://carto.com/){: target=_blank}, US
 * [Geoapify](https://www.geoapify.com/api/map-tiles/){: target=_blank}, Germany
+* [GeocodingAPI.dev](https://www.geocodingapi.dev/map-tiles){: target=_blank}, US
 * [Jawg](https://www.jawg.io/){: target=_blank}, France
 * [LatLng](https://www.latlng.work/){: target=_blank}, US
 * [Mapbox](http://mapbox.com/){: target=_blank}, US
