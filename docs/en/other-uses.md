@@ -16,6 +16,7 @@ We’ve focused on tiles, but since OpenStreetMap – uniquely – gives you acc
 
 ## Geocoding services
 
+* [GeocodingAPI.dev](https://www.geocodingapi.dev/){: target=_blank} provides a geocoding API combining OpenStreetMap with open national address and cadastre datasets.
 * [Gisgraphy](https://www.gisgraphy.com){: target=_blank} is an open source geocoder that provides API / webservices for forward and reverse geocoding with auto-completion, interpolation, location Bias, find nearby, all can be run offline or as hosted solutions. It provide some importers for Openstreetmap but also Openadresses, Geonames, and more.
 * [Nominatim](https://nominatim.org){: target=_blank} is the software behind OpenStreetMap’s geocoding service (placename ↔ lat/long).
 * [OpenCage](https://opencagedata.com/){: target=_blank} provides a geocoding API aggregating Nominatim and other open sources.
